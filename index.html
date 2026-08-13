@@ -600,7 +600,7 @@
         </div>
 
         <p class="note">
-          Hinweis: Login & Daten sind lokal (pro Browser). Für echte Multi-User über Geräte brauchst du ein Backend.
+          Hinweis: Login & Daten sind lokal.
         </p>
       </div>
     </section>
@@ -694,7 +694,7 @@
           </div>
           <div class="error" id="loginErr"></div>
           <p class="mini">
-            Hinweis: Das ist ein lokales Login (Browser). Für echte Nutzerkonten über mehrere Geräte ist ein Backend nötig.
+            Hinweis: Das ist ein lokales Login.
           </p>
         </div>
 
@@ -1847,7 +1847,7 @@
   async function init() {
     // Basic secure context check for crypto
     if (!window.isSecureContext) {
-      alert("Hinweis: Diese App benötigt HTTPS (Secure Context) für Login (WebCrypto). Auf GitHub Pages funktioniert das. Lokal bitte über einen Server starten (nicht file://).");
+      alert("Hinweis:  bitte über einen Server starten (nicht file://).");
     }
 
     wireEvents();
